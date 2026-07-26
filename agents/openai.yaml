@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Course Creator"
+  short_description: "Build synchronized instructor-led visual courses"
+  default_prompt: "Use $ai-course-creator to produce a polished, synchronized course video from my topic and instructor brief."
